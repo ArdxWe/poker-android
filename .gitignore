@@ -1,47 +1,17 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
-node_modules/
-
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
-
-# Native
+.gradle/
 .kotlin/
-*.orig.*
+.tools/
+.idea/
+**/build/
+local.properties
+*.iml
 *.jks
-*.p8
-*.p12
+*.keystore
 *.key
-*.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
-.DS_Store
 *.pem
-
-# local env files
 .env
 .env*.local
-
-# signing keys stay on the machine that builds the APK
-*.keystore
-
-# typescript
-*.tsbuildinfo
-
-example
-
-# generated native folders
-/ios
-/android
+node_modules/
+.expo/
+expo-env.d.ts
+.DS_Store
